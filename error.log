@@ -1,0 +1,2 @@
+# command-line-arguments
+cmd/main.go:19:48: cannot use "localhost:6379" (untyped string constant) as *redis.Options value in argument to redis.NewClient
